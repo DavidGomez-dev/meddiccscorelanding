@@ -42,7 +42,7 @@
                 <a class="d-flex align-items-center gap-2 btn private-button--primary px-5 py-2" href="https://ecosystem.hubspot.com/marketplace/apps/meddicc-score" target="_blank">Install for free <i class="bi bi-box-arrow-up-right"></i></a>
                 <a class="d-flex align-items-center gap-2 btn bg-black text-white px-5 py-2" href="mailto:{{ site.email }}?subject=Book%20a%20Setup%20call%20-%20Meddicc%20Score%20for%20HubSpot&amp;body=Hi%2C%0D%0A%0D%0AI%20would%20like%20to%20book%20a%20setup%20call%20for%20Meddicc%20Score%20for%20HubSpot.%20Please%20share%20available%20dates%20and%20times.%0D%0A%0D%0ARegards%2C%0D%0A%5BYour%20Name%5D">Book a 15-min setup call →</a>
               </div>
-              <p class="small text-muted mt-2 mb-0">You can also email {{ site.email }} directly.</p>
+              {% include booking-webmail.html platform="HubSpot" meeting="15-minute setup call" text_class="text-muted" %}
               <p class="my-0 fs-12px text-muted">No credit card required · Connects in minutes</p>
               <a class="d-flex align-items-center px-5 py-2" href="https://meddiccscore.com/">Not HubSpot?</a>
             </div>
@@ -876,7 +876,7 @@
             <div class="d-flex flex-column align-items-start gap-3 mb-4">
               <a class="btn private-button--primary px-4 py-3" href="https://ecosystem.hubspot.com/marketplace/apps/meddicc-score" target="_blank">Install from HubSpot Marketplace <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i></a>
               <a class="btn btn-light px-4 py-3" href="mailto:{{ site.email }}?subject=Book%20a%2015-minute%20setup%20call%20-%20Meddicc%20Score%20for%20HubSpot&amp;body=Hi%2C%0D%0A%0D%0AI%20would%20like%20to%20book%20a%2015-minute%20setup%20call%20for%20Meddicc%20Score%20for%20HubSpot.%20Please%20share%20available%20dates%20and%20times.%0D%0A%0D%0ARegards%2C%0D%0A%5BYour%20Name%5D">Book a 15-minute setup call</a>
-              <p class="small text-white mt-2 mb-0">You can also email {{ site.email }} directly.</p>
+              {% include booking-webmail.html platform="HubSpot" meeting="15-minute setup call" text_class="text-white" %}
             </div>
             <p class="final-cta-founder mb-0">
               Need help configuring MEDDICC, MEDDPICC or BANT in your HubSpot portal? Book a free 15-minute setup call and we’ll help you run your first score.

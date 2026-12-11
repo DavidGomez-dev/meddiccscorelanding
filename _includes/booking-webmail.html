@@ -1,0 +1,10 @@
+{%- capture subject -%}Book a {{ include.meeting }} - Meddicc Score for {{ include.platform }}{%- endcapture -%}
+{%- capture body -%}Hi, I would like to book a {{ include.meeting }} for Meddicc Score for {{ include.platform }}. Please share available dates and times.{%- endcapture -%}
+{%- assign recipient = site.email | url_encode -%}
+{%- assign subject = subject | url_encode | replace: '+', '%20' -%}
+{%- assign body = body | url_encode | replace: '+', '%20' -%}
+<p class="small mt-2 mb-0 {{ include.text_class }}">
+  Write to {{ site.email }} in
+  <a class="text-reset text-decoration-underline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ recipient }}&amp;su={{ subject }}&amp;body={{ body }}">Gmail</a>
+  or <a class="text-reset text-decoration-underline" href="https://outlook.office.com/mail/deeplink/compose?to={{ recipient }}&amp;subject={{ subject }}&amp;body={{ body }}">Outlook on the web</a>.
+</p>
