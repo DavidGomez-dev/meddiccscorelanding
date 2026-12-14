@@ -15,6 +15,7 @@
 # in the templates via {{ site.myvariable }}.
 title: Meddicc Score
 email: support@meddiccscore.com
+booking_url: "https://calendar.app.google/ck2Xk7R6HXDbyGHv5"
 pwalink: "https://app.meddiccscore.com/install"
 zohoappinstall: "https://app.meddiccscore.com/zoho/installlink"
 salesforceappinstall: "https://login.salesforce.com/packaging/installPackage.apexp?p0=04tQH00000Gm72nYAB"
