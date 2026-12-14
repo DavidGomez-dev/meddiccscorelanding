@@ -5,7 +5,7 @@ title: "Terms"
 
 # Terms and Conditions
 
-**Last updated: March 4, 2025**
+**Last updated: December 14, 2026**
 
 Please read these terms and conditions carefully before using Our Services.
 
@@ -19,11 +19,11 @@ The words of which the initial letter is capitalized have meanings defined under
 
 For the purposes of these Terms and Conditions:
 
-- **Application** means the software application MeddiccScore, an add-on to HubSpot.
-- **Application Store** means the digital distribution service operated and developed by HubSpot Inc. (HubSpot Marketplace) in which the Application has been downloaded.
+- **Application** means the Meddicc Score deal qualification service, including its CRM integrations and AI assistant connectors.
+- **Application Store** means a third-party marketplace or directory through which You obtain access to the Application.
 - **Affiliate** means an entity that controls, is controlled by or is under common control with a party, where “control” means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.
 - **Country** refers to: United Kingdom
-- **Company** (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to MeddiccScore.
+- **Company** (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to the UK-based sole trader operating under the name Meddicc Score.
 - **Device** means any device that can access the Service such as a computer, a cellphone or a digital tablet.
 - **Feedback** means feedback, innovations or suggestions sent by You regarding the attributes, performance or features of our Service.
 - **Goods** refer to the items offered for sale on the Service.
@@ -35,6 +35,14 @@ For the purposes of these Terms and Conditions:
 - **Third-party Social Media Service** means any services or content (including data, information, products or services) provided by a third-party that may be displayed, included or made available by the Service.
 - **You** means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
 
+## Using the MCP connector
+
+These Terms apply when You access Meddicc Score through any supported AI assistant, agent platform or other Model Context Protocol (MCP) client. You can review sales notes without a CRM account. Supply only information You are authorized to share with Meddicc Score and Your assistant provider. Review the evidence and gaps before relying on a qualification score or using it to make a sales decision.
+
+When You enable private history, You authorize Meddicc Score to save deal revisions at Your request. Linking an existing CRM account requires separate authorization from that account. For HubSpot, review the account and selected deal before approving an operation that can update answers, scores or configured CRM properties.
+
+The connector is free during early access, subject to usage limits. Connecting does not start a paid subscription. Your existing CRM subscription and any charges from Your assistant provider are separate. Your assistant provider’s terms apply to Your use of its service. See the [Privacy Policy](/privacy/) for how Meddicc Score handles reviews and connection records.
+
 ## Acknowledgment
 
 These are the Terms and Conditions governing the use of this Service and the agreement that operates between You and the Company. These Terms and Conditions set out the rights and obligations of all users regarding the use of the Service.
@@ -43,7 +51,7 @@ Your access to and use of the Service is conditioned on Your acceptance of and c
 
 By accessing or using the Service You agree to be bound by these Terms and Conditions. If You disagree with any part of these Terms and Conditions then You may not access the Service.
 
-You represent that you are of legal age in your jurisdiction to form a binding contract, and at least thirteen (13) years old. Children under the age of thirteen (13) are not permitted to use any of the Services. If you are between thirteen (13) and eighteen (18) years old, you must review this Agreement with your parent or guardian, and have them accept and approve your use of the Services.
+You must be at least 18 years old and have the legal capacity to enter into this agreement in Your jurisdiction to use the Service.
 
 Your access to and use of the Service is also conditioned on Your acceptance of and compliance with the Privacy Policy of the Company. Our Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your personal information when You use the Application or the Website and tells You about Your privacy rights and how the law protects You. Please read Our Privacy Policy carefully before using Our Service.
 

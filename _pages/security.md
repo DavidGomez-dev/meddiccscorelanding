@@ -5,35 +5,27 @@ title: "Security Policy"
 
 # Security Policy
 
-**Last updated: March 4, 2025**
+**Last updated: December 14, 2026**
 
 At Meddicc Score, we take the security of our users' data very seriously. This Security Policy outlines the measures we take to protect your information and ensure the integrity and confidentiality of your data.
 
-## Data Storage and Encryption
+## Connecting an MCP client
 
-### How Your Data is Stored
+Supported AI assistants, agent platforms and other Model Context Protocol (MCP) clients connect to Meddicc Score over HTTPS using OAuth. The sign-in flow checks the client and callback address and uses PKCE to bind the authorization code to the requesting client. Enter verification and pairing codes on the Meddicc Score authorization page. Keep them out of chats and support messages.
 
-Your data is stored securely on servers located in Frankfurt, Germany, managed by Amazon Web Services (AWS). We use (Under NDA) for our database storage, which is also hosted on AWS. AWS provides robust security measures to protect your data, including physical security controls, network security, and data encryption.
+**Personal workspace.** Email verification connects you to your personal workspace. A one-time review processes the supplied notes without creating a saved deal. When you enable private history, you can ask the assistant to save and read revisions. Access checks scope those revisions to the authorized workspace.
 
-### How Your Data is Transferred
+**HubSpot account.** An administrator must authorize account linking. The connector can read deals across that account. It does not apply the individual seller’s HubSpot record visibility. Check the portal, deal and requested action on the approval page before starting, recalculating or refilling a qualification. These operations can save changes. A refill respects locked answers.
 
-All data transferred between your device and our servers is encrypted using Secure Socket Layer (SSL) technology to ensure its confidentiality and integrity during transmission.
+**Ending access.** Disconnect Meddicc Score in your assistant settings. For help revoking a connection, contact support with the assistant name and, for HubSpot, the portal ID. You can request deletion of saved reviews separately. [Support](mailto:support@meddiccscore.com)
 
-### Security Measures
+## CRM integrations
 
-We implement a variety of security measures to maintain the safety of your personal information when you enter, submit, or access your personal information. These measures include:
+The embedded HubSpot application uses HubSpot authentication. The separate assistant connector requires its own consent before it can access a linked CRM account.
 
-- **Encryption**: All data is encrypted both in transit and at rest using industry-standard encryption algorithms.
-- **Access Controls**: Access to your data is restricted to authorized personnel only, and we regularly review our access controls to ensure they are up-to-date.
-- **Regular Security Audits**: We conduct regular security audits and assessments to identify and address potential vulnerabilities in our systems.
-- **Data Anonymization**: Where possible, we anonymize data to protect your privacy.
-- **Daily Backups**: We perform daily backups of our (Under NDA) database to ensure data integrity and availability.
+## Database storage and backups
 
-## Authentication and Authorization
-
-### HubSpot Integration
-
-Authentication is handled through HubSpot, as our application runs inside the HubSpot environment. Users must authenticate with HubSpot before accessing our application. This ensures that only authorized users can access the application and its data.
+Our primary production database is hosted in Frankfurt, Germany. Database backups have a seven-day retention period. See the [deletion instructions](/privacy/#data-retention-and-deletion) for personal workspaces and HubSpot-linked accounts.
 
 ## Incident Response
 
@@ -48,11 +40,11 @@ In the unlikely event of a data breach, we will promptly notify you and the rele
 
 ## Monitoring and Logging
 
-While we currently do not use specific tools for monitoring and logging security events, we are evaluating the implementation of such tools to enhance our security posture. Monitoring and logging can help detect and respond to security incidents more effectively.
+For connector tool calls we record the account, user identifier, assistant, tool name, time, result status, duration and reported model token counts when available. Tool-call audit entries omit the submitted notes and response content and expire after 90 days. Private reviews saved at a seller’s request are stored separately. [Privacy policy](/privacy/)
 
 ## Third-Party Service Providers
 
-We use several third-party service providers (sub-processors) to perform services on our behalf. These providers are listed in our Privacy Policy. We ensure that all third-party service providers adhere to strict security standards to protect your data.
+We use several third-party service providers (sub-processors) to perform services on our behalf. Our [Privacy Policy](/privacy/#service-providers-and-the-data-they-handle) explains what each provider category handles and how to request provider details. We ensure that all third-party service providers adhere to strict security standards to protect your data.
 
 ## User Responsibilities
 

@@ -5,13 +5,25 @@ title: "Privacy"
 
 # Privacy Policy
 
-**Last updated: July 4, 2025**
+**Last updated: December 14, 2026**
 
-Meddicc Score (“we” or “us” or “our”) respects the privacy of our users (“user” or “you”). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our mobile application (the “Application”). We are committed to protecting your privacy and complying with the **General Data Protection Regulation (GDPR)** and other applicable data protection laws. Please read this Privacy Policy carefully. **IF YOU DO NOT AGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS OUR APPLICATIONS.**
+Meddicc Score (“we” or “us” or “our”) respects the privacy of our users (“user” or “you”). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use Meddicc Score through a CRM integration, our website or an AI assistant connector (the “Application”). We are committed to protecting your privacy and complying with the **General Data Protection Regulation (GDPR)** and other applicable data protection laws. Please read this Privacy Policy carefully. **IF YOU DO NOT AGREE WITH THE TERMS OF THIS PRIVACY POLICY, PLEASE DO NOT ACCESS OUR APPLICATIONS.**
 
 We reserve the right to make changes to this Privacy Policy at any time and for any reason. We will alert you about any changes by updating the “Last updated” date of this Privacy Policy. You are encouraged to periodically review this Privacy Policy to stay informed of updates. You will be deemed to have been made aware of, will be subject to, and will be deemed to have accepted the changes in any revised Privacy Policy by your continued use of the Application after the date such revised Privacy Policy is posted.
 
 This Privacy Policy does not apply to the third-party online/mobile store or marketplace from which you install the Application or make payments, including any in-app virtual items, which may also collect and use data about you. We are not responsible for any of the data collected by any such third party.
+
+## Using the MCP connector
+
+Meddicc Score for Agents connects to supported AI assistants and agent platforms through the Model Context Protocol (MCP). These practices apply whichever compatible client you authorize. The tools available depend on the account you link and the permissions you grant.
+
+**What reaches Meddicc Score.** When you ask for a review, your assistant sends the deal notes and supporting evidence included in the tool call. Meddicc Score checks the cited passages, calculates the score and returns the assessment to the assistant. The connector has no tool for browsing your assistant’s conversation history, memory or files. The client you use also receives the tool result. Its operator’s privacy policy and your account or organization settings govern its handling of the conversation. For example, see the policies for Claude and ChatGPT. [Anthropic privacy policy](https://www.anthropic.com/legal/privacy) · [OpenAI privacy policy](https://openai.com/policies/privacy-policy/)
+
+**One-time reviews.** You verify your email to connect. Meddicc Score processes the notes for the request without saving the notes or assessment in deal history. We use a transactional email service to deliver the sign-in code. We keep authentication and usage records to secure the connection, enforce limits and troubleshoot errors. The connector’s tool-call audit records use account and user identifiers, assistant, tool name, time, status, duration and model token counts when reported. They expire after 90 days. The audit excludes notes and tool results.
+
+**Private deal history.** If you enable history and ask to save, Meddicc Score stores the deal name and ID, revision, date, score, assessment, supporting quotes and any source reference you supply. Quotes can contain customer information. You can retrieve earlier revisions from another authorized assistant connected to the same personal workspace. Disconnecting an assistant ends that route of access. Saved reviews remain available in the workspace. To request a copy or deletion, email support from your verified address. [Contact support](mailto:support@meddiccscore.com)
+
+**Linked CRM accounts.** Linking requires separate authorization. A matching email alone does not grant access. In a linked HubSpot account, the assistant can receive deal details and saved qualifications across the authorized account, including records beyond an individual seller’s HubSpot view. Starting, refilling or recalculating a qualification requires approval. A refill can send selected CRM activity and answers to the configured AI provider and save updated answers, scores and configured CRM fields. A personal notes review makes no separate request from Meddicc Score to an AI provider.
 
 ## Integration with HubSpot
 
@@ -77,7 +89,7 @@ Our app integrates services powered by multiple third-party artificial intellige
    The AI models (e.g., OpenAI’s GPT, Google’s Gemini, Anthropic’s Claude, and Meta’s Llama via Groq) are advanced language models designed to generate responses, suggestions, and content based on user input. While these models strive to provide accurate and relevant outputs, you understand that responses may occasionally be incomplete, inaccurate, or unsuitable for your specific situation.
 
 2. **Choice of Provider**  
-   You may select which AI provider is used when interacting with our app. Each provider operates independently and applies its own privacy and data-handling practices. By choosing a provider, you consent to the processing of your data according to that provider’s terms.
+   For supported CRM AI features, the account configuration determines which AI provider receives the request. Each provider operates independently and applies its own privacy and data-handling practices. By choosing a provider, you consent to the processing of your data according to that provider’s terms.
 
 3. **Data Handling**
 
@@ -99,16 +111,6 @@ Our app integrates services powered by multiple third-party artificial intellige
    AI technologies evolve rapidly. We may add, modify, or discontinue integrations with specific AI providers at any time, without prior notice. This section of our privacy policy will be updated accordingly.
 
 ---
-
-### Provider Comparison Table
-
-| Provider                | Data Destination                 | Used for Training?     | Privacy Policy Link                                                                                                 |
-| ----------------------- | -------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| **OpenAI (Direct API)** | OpenAI servers                   | No (as of Mar 1, 2023) | [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy)                                                 |
-| **OpenAI (Azure)**      | Microsoft Azure infrastructure   | No (per Microsoft)     | [Microsoft Privacy Statement](https://privacy.microsoft.com/)                                                       |
-| **Google Gemini**       | Google servers                   | No (per Google)        | [Google Privacy Policy](https://policies.google.com/privacy)                                                        |
-| **Anthropic Claude**    | Anthropic servers                | No (per Anthropic)     | [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy)                                                 |
-| **Meta Llama (Groq)**   | Groq infrastructure (Meta model) | No (per Groq/Meta)     | [Groq Privacy Policy](https://groq.com/privacy), [Meta Privacy Policy](https://www.metaplatforms.com/legal/privacy) |
 
 ## Use of Your Information
 
@@ -140,16 +142,18 @@ If we believe the release of information about you is necessary to respond to le
 
 We may share your information with third parties that perform services for us or on our behalf, including payment processing, data analysis, email delivery, hosting services, customer service, and marketing assistance.
 
-#### List of Sub-processors
+#### Service providers and the data they handle
 
-| Legal Entity | Purpose of Processing            | Location(s)   |
-| ------------ | -------------------------------- | ------------- |
-| (NDA needed) | Cloud Infrastructure             | United States |
-| Google LLC   | Website Analytics, Email         | United States |
-| (NDA needed) | Database Infrastructure          | United States |
-| Github, Inc. | Landing page, repository         | United States |
-| Sendinblue   | Platform and Marketing Messaging | France        |
-| Stripe, Inc. | Billing platform                 | United States |
+| Service | Purpose |
+| --- | --- |
+| Application hosting | Runs the connector and processes authorized tool requests. |
+| Managed database hosting | Stores account and connection records, usage events and saved assessments. |
+| Brevo (formerly Sendinblue) | Delivers verification codes and service emails to your email address. |
+| AI service selected for CRM features | Processes selected deal activity and answers when an authorized CRM operation uses that service. |
+| GitHub and Google | Provide public website hosting, website analytics or business email, depending on the service used. |
+| Stripe | Processes billing information for paid products. |
+
+For the identities of providers that handle your data, their processing locations, and information about applicable transfer safeguards, contact [support@meddiccscore.com](mailto:support@meddiccscore.com).
 
 ### Affiliates
 
@@ -169,27 +173,7 @@ You should be aware that getting a new computer, installing a new browser, upgra
 
 We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse. Any information disclosed online is vulnerable to interception and misuse by unauthorized parties. Therefore, we cannot guarantee complete security if you provide personal information.
 
-### How Your Data is Stored
-
-Your data is stored securely on servers located in Frankfurt, Germany, managed by Amazon Web Services (AWS). We use MongoDB for our database storage, which is also hosted on AWS. See their Privacy Policies here:
-
-https://www.mongodb.com/legal
-
-### How Your Data is Transferred
-
-All data transferred between your device and our servers is encrypted using Secure Socket Layer (SSL) technology to ensure its confidentiality and integrity during transmission.
-
-### Where Your Data is Stored
-
-Your data is stored in AWS data centers located in Frankfurt, Germany. AWS provides robust security measures to protect your data, including physical security controls, network security, and data encryption.
-
-### Security Measures
-
-We implement a variety of security measures to maintain the safety of your personal information when you enter, submit, or access your personal information. These measures include:
-
-- **Encryption**: All data is encrypted both in transit and at rest using industry-standard encryption algorithms.
-- **Access Controls**: Access to your data is restricted to authorized personnel only, and we regularly review our access controls to ensure they are up-to-date.
-- **Regular Security Audits**: We conduct regular security audits and assessments to identify and address potential vulnerabilities in our systems.
+Meddicc Score stores assessments and operational records in its primary production database in Frankfurt, Germany. Assistant connections use HTTPS. The security page explains the authorization, workspace isolation and approval controls used by the connector. [Security policy](/security/)
 
 ### What Happens in Case of a Breach
 
@@ -199,7 +183,11 @@ In the unlikely event of a data breach, we will promptly notify you and the rele
 
 ### Data Retention and Deletion
 
-You have the right to delete your data at any time. You can delete your account and all associated data within the app or by contacting our support team. Upon request, we will delete your data from our systems, except where we are required to retain it for legal or regulatory purposes.
+**Personal MCP workspace.** Email [support@meddiccscore.com](mailto:support@meddiccscore.com) from your verified address to request deletion. Support can remove your workspace and all its saved deal revisions from the active database. Your assistant provider handles deletion of conversations held in its own service.
+
+**HubSpot integration.** A Meddicc Score account administrator can choose **Delete account** in the app settings in HubSpot. This applies to the whole linked Meddicc Score account, including its users and their associated Meddicc Score deal records. To delete a separate personal MCP workspace, use the support contact above.
+
+**Backups.** After deletion from the active database, earlier backup copies may contain the deleted records for up to seven days, until those backups expire. We may retain records that we are legally required to keep.
 
 ### Emails and Communications
 
@@ -225,7 +213,7 @@ If you are under 18 years of age, reside in California, and have a registered ac
 
 ### 1. Data Controller & Representative
 
-We (**Meddicc Score**) are the Data Controller.
+Meddicc Score is operated by a UK-based sole trader. Meddicc Score is the data controller for its own account administration and service usage records.
 
 For EU/UK data subjects, our EU Representative (if applicable) is:
 
@@ -258,10 +246,9 @@ We process personal data only if we have:
 - Email, billing address, payment information (card numbers are not stored by us)  
   _Purpose: Transaction processing. All financial data is handled by Stripe under their policy._
 
-**D. ChatGPT/OpenAI Data Usage**
+**D. Assistant connector data**
 
-- Only user input data (not stored for our use)  
-  _Purpose: To power AI features. Data is processed according to OpenAI’s policy (not used for model training as of March 2023)._
+- Email verification, connection records, tool usage and any deal revisions you ask to save are described in [Using the MCP connector](#using-the-mcp-connector).
 
 **E. Non-stored HubSpot Records**
 
@@ -269,16 +256,14 @@ We process personal data only if we have:
 
 ### 4. Data Transfers & Sub-processors
 
-- We use EU-region servers (e.g., Frankfurt, Amsterdam) for data storage.
-- Sub-processors include Stripe (US), Google Analytics, Sendinblue (France), GitHub, AWS, etc.
-- All transfers outside the EU/UK are subject to Standard Contractual Clauses, ensuring adequate protection.
+- Processing locations can differ between hosting, database, email, CRM and AI services. Contact support for information specific to your deployment.
+- The [service provider section](#service-providers-and-the-data-they-handle) explains the purpose of each recipient category and how to request transfer information.
 
 ### 5. Security Measures
 
 - Encryption in transit and at rest (SSL/TLS, AES)
 - Access control for authorized staff only
-- Regular security audits and daily database backups
-- Incident response & breach notification within 72 hours to individuals and relevant authorities
+- Incident response and notification of affected individuals and relevant authorities as required by applicable law.
 
 ### 6. Cookies & Tracking
 
@@ -290,7 +275,7 @@ We process personal data only if we have:
 
 - Data is kept only as long as necessary for its purpose, with specific retention periods:
   - **Contract/account-related:** Until termination plus statutory period (e.g., tax/accounting law)
-  - **Analytics/usage:** Anonymized or deleted after X months
+  - **Analytics/usage:** Connector tool-call audit records expire after 90 days. Retention for other records depends on their operational purpose and applicable legal obligations
 - You will be informed of the retention period during data collection.
 
 ### 8. Your Rights (under GDPR & UK GDPR)
@@ -310,7 +295,7 @@ You can, at no cost and usually within one month:
 
 ### 10. Children
 
-Our app is not intended for those under 16. We do not knowingly collect their data.
+Meddicc Score is for users aged 18 and over. If you believe someone under 18 has opened an account, contact [support@meddiccscore.com](mailto:support@meddiccscore.com).
 
 ### 11. Policy Changes
 
@@ -346,11 +331,11 @@ Information you’ve opted into by using our service, like:
 
 A link to our Privacy Policy and instructions for managing preferences is always included.
 
-#### 3. Promotional & Marketing Emails (Consent Granted on installation)
+#### 3. Promotional & Marketing Emails
 
 If we do send offers—such as discounts, new product announcements, or upsells—it’s only after:
 
-- You have explicitly opted in by installing the app.
+- You have explicitly opted in to receive marketing emails. Connecting an assistant or requesting a verification code does not subscribe you.
 - You are clearly informed how to unsubscribe at any time in every email.
 
 If even so, you want do not want to receive any email from us, please contact us.
